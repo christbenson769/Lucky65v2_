@@ -1,0 +1,36 @@
+{
+    "keyboard_name": "lucky65v2",
+    "manufacturer": "DuyDo",
+    "url":"",
+    "maintainer": "DuyDo",
+    "usb": {
+        "vid": "0x342D",
+        "pid": "0xE407",
+        "device_version": "1.0.2",
+        "suspend_wakeup_delay": 400,
+        "force_nkro": true
+    },
+    "processor": "WB32FQ95",
+    "bootloader": "wb32-dfu",
+    "features": {
+        "bootmagic": true,
+        "mousekey": true,
+        "extrakey": true,
+        "console": false,
+        "command": false,
+        "nkro": true,
+        "rgb_matrix": true
+    },
+    "matrix_pins": {
+        "cols": ["B0", "B1", "B2", "B3", "B4", "B5", "B6", "B7", "C12", "D2", "B10", "B11", "A10", "A15", "A9"],
+        "rows": ["A1", "A2", "A3", "A4", "A8"]
+    },
+    "diode_direction": "ROW2COL",
+    "rgb_matrix": {
+        "driver": "ws2812"
+    },
+    "ws2812": {
+        "pin": "B15",
+        "driver": "spi"
+    }
+}
